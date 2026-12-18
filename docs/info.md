@@ -1,20 +1,7 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works
+The starter circuit adds the unsigned 8-bit values on `ui_in` and `uio_in`. It drives the low 8 bits of the sum on `uo_out` and leaves the bidirectional pins configured as inputs.
 
 ## How to test
 
-Explain how to use your project
-
-## External hardware
-
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Drive decimal 20 on `ui_in` and decimal 30 on `uio_in`. Read decimal 50 on `uo_out`. The cocotb test runs this check in simulation.
